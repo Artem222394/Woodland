@@ -1,0 +1,24 @@
+{
+  "entity.woodland.wooden": "Wooden",
+  "entity.woodland.wooden2": "Wooden (Smart)",
+  "entity.woodland.oak_stander": "Oak Stander",
+  "entity.woodland.oak_attacker": "Oak Attacker",
+  "entity.woodland.oak_giant": "Oak Giant",
+  "entity.woodland.oak_stalker": "Oak Stalker",
+  "entity.woodland.oak_mimic": "Oak Mimic",
+  "entity.woodland.wood_stalker": "Wood Stalker",
+  "entity.woodland.wood_attacker": "Wood Attacker",
+  "entity.woodland.wood_giant": "Wood Giant",
+  "entity.woodland.wood_big": "Wood Big",
+  "entity.woodland.slep": "Slep",
+  "item.woodland.wood_key": "Wood Key",
+  "block.woodland.wood_key_block": "Wood Key Block",
+  
+  "subtitles.woodland.entity.step": "Wooden footsteps",
+  "subtitles.woodland.entity.creak": "Wood creaking",
+  "subtitles.woodland.entity.whisper": "Whispers in the dark",
+  "subtitles.woodland.woodattack": "The Great Hunt begins",
+  
+  "commands.woodconfig.success": "Teleported to TestWorld",
+  "commands.woodconfig.failed": "Failed to teleport to TestWorld"
+}

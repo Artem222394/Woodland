@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "the_backwoods:petrified_thickwoods",
+  "features": "the_backwoods:petrified_thickwoods_tree",
+  "step": "surface_structures"
+}

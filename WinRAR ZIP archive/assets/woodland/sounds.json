@@ -1,0 +1,211 @@
+{
+  "entity.step": {
+    "sounds": [
+      {
+        "name": "woodland:step",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.woodland.entity.step"
+  },
+  "entity.step1": {
+    "sounds": [
+      {
+        "name": "woodland:step1",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.woodland.entity.step"
+  },
+  "entity.creak": {
+    "sounds": [
+      {
+        "name": "woodland:creak",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.woodland.entity.creak"
+  },
+  "entity.whisper": {
+    "sounds": [
+      {
+        "name": "woodland:whisper",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.woodland.entity.whisper"
+  },
+  "woodattack": {
+    "sounds": [
+      {
+        "name": "woodland:woodattack",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.woodland.woodattack"
+  },
+  "old.step.grass": {
+    "sounds": [
+      "woodland:grass1",
+      "woodland:grass2",
+      "woodland:grass3",
+      "woodland:grass4"
+    ]
+  },
+  "old.step.gravel": {
+    "sounds": [
+      "woodland:gravel1",
+      "woodland:gravel2",
+      "woodland:gravel3",
+      "woodland:gravel4"
+    ]
+  },
+  "old.step.stone": {
+    "sounds": [
+      "woodland:stone1",
+      "woodland:stone2",
+      "woodland:stone3",
+      "woodland:stone4"
+    ]
+  },
+  "old.step.wood": {
+    "sounds": [
+      "woodland:wood1",
+      "woodland:wood2",
+      "woodland:wood3",
+      "woodland:wood4"
+    ]
+  },
+  "ambient.cave": {
+    "sounds": [
+      {
+        "name": "woodland:cave1",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.woodland.ambient.cave"
+  },
+  "wooden.spawn": {
+    "sounds": [
+      {
+        "name": "woodland:cave1",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.woodland.wooden.spawn"
+  },
+  "dimension.enter": {
+    "sounds": [
+      {
+        "name": "woodland:cave10",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.woodland.dimension.enter"
+  },
+  "entity.stare": {
+    "sounds": [
+      {
+        "name": "woodland:cave10",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.woodland.entity.stare"
+  },
+  "music.calm1": {
+    "sounds": [
+      {
+        "name": "woodland:music/calm1",
+        "stream": true
+      }
+    ]
+  },
+  "music.calm2": {
+    "sounds": [
+      {
+        "name": "woodland:music/calm2",
+        "stream": true
+      }
+    ]
+  },
+  "music.calm3": {
+    "sounds": [
+      {
+        "name": "woodland:music/calm3",
+        "stream": true
+      }
+    ]
+  },
+  "music.hal1": {
+    "sounds": [
+      {
+        "name": "woodland:music/hal1",
+        "stream": true
+      }
+    ]
+  },
+  "music.hal2": {
+    "sounds": [
+      {
+        "name": "woodland:music/hal2",
+        "stream": true
+      }
+    ]
+  },
+  "music.hal3": {
+    "sounds": [
+      {
+        "name": "woodland:music/hal3",
+        "stream": true
+      }
+    ]
+  },
+  "music.hal4": {
+    "sounds": [
+      {
+        "name": "woodland:music/hal4",
+        "stream": true
+      }
+    ]
+  },
+  "music.nuance1": {
+    "sounds": [
+      {
+        "name": "woodland:music/nuance1",
+        "stream": true
+      }
+    ]
+  },
+  "music.nuance2": {
+    "sounds": [
+      {
+        "name": "woodland:music/nuance2",
+        "stream": true
+      }
+    ]
+  },
+  "music.piano1": {
+    "sounds": [
+      {
+        "name": "woodland:music/piano1",
+        "stream": true
+      }
+    ]
+  },
+  "music.piano2": {
+    "sounds": [
+      {
+        "name": "woodland:music/piano2",
+        "stream": true
+      }
+    ]
+  },
+  "music.piano3": {
+    "sounds": [
+      {
+        "name": "woodland:music/piano3",
+        "stream": true
+      }
+    ]
+  }
+}

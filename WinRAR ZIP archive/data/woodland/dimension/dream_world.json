@@ -1,0 +1,10 @@
+{
+  "type": "woodland:dream_world_type",
+  "generator": {
+    "type": "woodland:dream_world",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "woodland:dream_world_biome"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "woodland:testworld_type",
+  "generator": {
+    "type": "woodland:testworld",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "minecraft:plains"
+    },
+    "generation_type": "woodbasic",
+    "settings": {
+      "structures": {
+        "structures": {}
+      }
+    }
+  }
+}

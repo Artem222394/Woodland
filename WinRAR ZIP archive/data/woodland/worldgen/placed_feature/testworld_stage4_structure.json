@@ -1,0 +1,9 @@
+{
+  "feature": "woodland:testworld_stage4_structure",
+  "placement": [
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    }
+  ]
+}

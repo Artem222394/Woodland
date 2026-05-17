@@ -1,0 +1,11 @@
+{
+  "type": "woodland:woodworld_stage5_type",
+  "generator": {
+    "type": "woodland:testworld",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "woodland:woodworld_stage5_biome"
+    },
+    "generation_type": "woodbasic"
+  }
+}

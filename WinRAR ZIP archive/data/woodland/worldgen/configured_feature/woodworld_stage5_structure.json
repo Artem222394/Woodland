@@ -1,0 +1,19 @@
+{
+  "type": "woodland:woodland_structure",
+  "config": {
+    "structure": "woodland:house1",
+    "random_rotation": false,
+    "random_mirror": false,
+    "ignored_blocks": "#minecraft:air",
+    "offset": [0, 0, 0],
+    "grid_spacing": 50,
+    "y_level": 64,
+    "structure_pool": [
+      { "structure": "woodland:house1", "weight": 20 },
+      { "structure": "woodland:house2", "weight": 20 },
+      { "structure": "woodland:house3", "weight": 20 },
+      { "structure": "woodland:house4", "weight": 20 },
+      { "structure": "woodland:house5", "weight": 20 }
+    ]
+  }
+}

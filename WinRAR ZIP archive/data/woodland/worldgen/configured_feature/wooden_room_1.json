@@ -1,0 +1,10 @@
+{
+  "type": "woodland:woodland_structure",
+  "config": {
+    "structure": "woodland:wood2",
+    "random_rotation": true,
+    "random_mirror": false,
+    "ignored_blocks": "#minecraft:air",
+    "offset": [0, 0, 0]
+  }
+}

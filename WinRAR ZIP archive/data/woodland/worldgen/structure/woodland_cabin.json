@@ -1,0 +1,8 @@
+{
+  "type": "woodland:woodland_cabin",
+  "biomes": "#minecraft:is_overworld",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin",
+  "template": "woodland:woodland_cabin"
+}

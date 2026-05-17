@@ -1,0 +1,59 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.wooddie",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 1.5,
+				"visible_bounds_offset": [0, 0.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bone6",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{"origin": [-1, 0, -14], "size": [4, 4, 10], "pivot": [0, 0, 0], "rotation": [-170, 42.5, 180], "uv": [-8, -8]}
+					]
+				},
+				{
+					"name": "bone5",
+					"pivot": [2, 0, -9],
+					"cubes": [
+						{"origin": [0, 0, -18], "size": [4, 5, 4], "pivot": [2, 0, -9], "rotation": [-167.5, 17, 180], "uv": [-3, -2]}
+					]
+				},
+				{
+					"name": "bone4",
+					"pivot": [-0.3, 0, 12.3],
+					"cubes": [
+						{"origin": [-2.3, 0, 2.3], "size": [7, 7, 8], "pivot": [-0.3, 0, 12.3], "rotation": [15, -10, 0], "uv": [-7, -6]}
+					]
+				},
+				{
+					"name": "bone3",
+					"pivot": [1, 0, 2.5],
+					"cubes": [
+						{"origin": [0, 0, -8.5], "size": [4, 4, 6], "pivot": [1, 0, 2.5], "rotation": [12.5, -42.5, 0], "uv": [-4, -4]}
+					]
+				},
+				{
+					"name": "bone2",
+					"pivot": [2, 0, 0],
+					"cubes": [
+						{"origin": [0, 0, -11], "size": [5, 5, 6], "pivot": [2, 0, 0], "rotation": [15, 0, 0], "uv": [-5, -4]}
+					]
+				},
+				{
+					"name": "bone",
+					"pivot": [-5, 0, 4],
+					"cubes": [
+						{"origin": [-11, 0, -7], "size": [7, 5, 8], "pivot": [-5, 0, 4], "rotation": [20, -10, 0], "uv": [-10, -5]}
+					]
+				}
+			]
+		}
+	]
+}

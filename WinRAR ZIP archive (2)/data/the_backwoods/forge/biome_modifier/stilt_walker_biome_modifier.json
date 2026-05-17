@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "the_backwoods:uniform_grain",
+    "the_backwoods:pillar_thicket"
+  ],
+  "spawners": {
+    "type": "the_backwoods:stilt_walker",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

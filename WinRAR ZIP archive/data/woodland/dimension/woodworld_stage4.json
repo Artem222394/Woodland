@@ -1,0 +1,10 @@
+{
+  "type": "woodland:woodworld_stage4_type",
+  "generator": {
+    "type": "woodland:stage4",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "woodland:woodworld_stage4_biome"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "entity.woodland.wooden": "Drewniany",
+  "entity.woodland.wooden2": "Drewniany (Inteligentny)",
+  "entity.woodland.oak_stander": "Debowy Obserwator",
+  "entity.woodland.oak_attacker": "Debowy Atakujacy",
+  "entity.woodland.oak_giant": "Debowy Gigant",
+  "entity.woodland.oak_stalker": "Debowy Lowca",
+  "entity.woodland.oak_mimic": "Debowy Mimic",
+  "entity.woodland.wood_stalker": "Drewniany Lowca",
+  "entity.woodland.wood_attacker": "Drewniany Atakujacy",
+  "entity.woodland.wood_giant": "Drewniany Gigant",
+  "entity.woodland.wood_big": "Drewniany Tytan",
+  "item.woodland.wood_key": "Drewniany Klucz",
+  "block.woodland.wood_key_block": "Blok Drewnianego Klucza",
+
+  "subtitles.woodland.entity.step": "Drewniane kroki",
+  "subtitles.woodland.entity.creak": "Skrzypienie drewna",
+  "subtitles.woodland.entity.whisper": "Szepty w ciemnosci",
+  "subtitles.woodland.woodattack": "Wielkie Polowanie sie zaczyna",
+
+  "commands.woodconfig.success": "Teleportowano do TestWorld",
+  "commands.woodconfig.failed": "Nie udalo sie teleportowac do TestWorld"
+}

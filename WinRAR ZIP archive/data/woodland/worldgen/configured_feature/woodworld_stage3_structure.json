@@ -1,0 +1,16 @@
+{
+  "type": "woodland:woodland_structure",
+  "config": {
+    "structure": "woodland:tunnel",
+    "random_rotation": false,
+    "random_mirror": false,
+    "ignored_blocks": "#minecraft:air",
+    "offset": [0, 1, 0],
+    "grid_spacing": 1,
+    "y_level": 64,
+    "structure_pool": [
+      { "structure": "woodland:tunnel", "weight": 50 },
+      { "structure": "woodland:tunnel_turn", "weight": 50 }
+    ]
+  }
+}

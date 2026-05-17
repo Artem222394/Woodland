@@ -1,0 +1,16 @@
+{
+  "type": "woodland:woodland_structure",
+  "config": {
+    "structure": "woodland:woodwall",
+    "random_rotation": false,
+    "random_mirror": false,
+    "ignored_blocks": "#minecraft:air",
+    "offset": [0, 0, 0],
+    "grid_spacing": 1,
+    "y_level": 64,
+    "structure_pool": [
+      { "structure": "woodland:woodwall", "weight": 50 },
+      { "structure": "woodland:woodwalldoor", "weight": 50 }
+    ]
+  }
+}

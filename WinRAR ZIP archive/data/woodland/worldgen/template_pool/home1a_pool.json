@@ -1,0 +1,15 @@
+{
+  "name": "woodland:home1a_pool",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "woodland:home1a",
+        "processors": "woodland:wooddie_spawn",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

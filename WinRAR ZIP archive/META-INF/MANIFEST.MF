@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: woodland
+Specification-Vendor: globalddonater
+Specification-Version: 1
+Implementation-Title: woodland
+Implementation-Version: 1.0.0
+Implementation-Vendor: globalddonater
+Implementation-Timestamp: 2026-05-15T02:56:59+0300
+

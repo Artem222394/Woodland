@@ -1,0 +1,10 @@
+{
+  "type": "woodland:woodworld_stage12_type",
+  "generator": {
+    "type": "woodland:stage12",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "woodland:woodworld_stage12_biome"
+    }
+  }
+}

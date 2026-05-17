@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "woodland:block/wood_portal_ew"
+    },
+    "axis=z": {
+      "model": "woodland:block/wood_portal_ns"
+    }
+  }
+}

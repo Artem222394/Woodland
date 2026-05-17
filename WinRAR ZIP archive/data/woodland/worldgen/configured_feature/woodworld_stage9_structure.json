@@ -1,0 +1,17 @@
+{
+  "type": "woodland:woodland_structure",
+  "config": {
+    "structure": "woodland:ddd1",
+    "random_rotation": false,
+    "random_mirror": false,
+    "ignored_blocks": "#minecraft:air",
+    "offset": [0, 0, 0],
+    "grid_spacing": 1,
+    "y_level": 64,
+    "structure_pool": [
+      { "structure": "woodland:ddd1", "weight": 100 }
+    ],
+    "place_floor": false,
+    "place_roof": false
+  }
+}

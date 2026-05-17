@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "the_backwoods:splinter_nest",
+    "the_backwoods:pillar_thicket"
+  ],
+  "spawners": {
+    "type": "the_backwoods:blindspot_splinter",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 17
+  }
+}

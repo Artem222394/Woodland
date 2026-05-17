@@ -1,0 +1,15 @@
+{
+  "type": "woodland:woodland_structure",
+  "config": {
+    "structure": "woodland:woodtree",
+    "random_rotation": false,
+    "random_mirror": false,
+    "ignored_blocks": "#minecraft:air",
+    "offset": [0, 0, 0],
+    "grid_spacing": 1,
+    "y_level": 64,
+    "place_floor": false,
+    "place_roof": false,
+    "use_origin_y": true
+  }
+}

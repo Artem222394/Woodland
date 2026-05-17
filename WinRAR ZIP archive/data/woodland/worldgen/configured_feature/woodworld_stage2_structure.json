@@ -1,0 +1,19 @@
+{
+  "type": "woodland:woodland_structure",
+  "config": {
+    "structure": "woodland:labyrint1",
+    "random_rotation": false,
+    "random_mirror": false,
+    "ignored_blocks": "#minecraft:air",
+    "offset": [0, 0, 0],
+    "grid_spacing": 1,
+    "y_level": 64,
+    "structure_pool": [
+      { "structure": "woodland:labyrint1", "weight": 90 },
+      { "structure": "woodland:labyrint5", "weight": 45 },
+      { "structure": "woodland:labyrint4", "weight": 35 },
+      { "structure": "woodland:labyrint3", "weight": 25 },
+      { "structure": "woodland:labyrintsecret", "weight": 10 }
+    ]
+  }
+}
